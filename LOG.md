@@ -1,5 +1,11 @@
 # Project log
 
+## 2026-11-28 · Daily CTA check: all clear (delivery not verified)
+- **Done:** Live site checked at desktop and 375px: nav anchors land on their sections, all 3 audit buttons open the popup, × and Back to the site close it, Copy address, validation (empty, bad email, unticked consent), privacy/referral/favicon/og/scrollcraft all 200. No console errors, no horizontal scroll.
+- **Done:** Test opt-in ("CTA Test") POST to Web3Forms returned 200 with `success: true` and YES consent; thank-you showed.
+- **Waiting on:** Gmail delivery check skipped: Claude in Chrome disconnected and then rejected navigation to mail.google.com.
+- **Next:** Same check tomorrow; confirm today's "CTA Test" email reached team@scottmcfall.com.
+
 ## 2026-11-27 · Daily CTA check: all clear
 - **Done:** Live site checked at desktop and 375px: nav anchors (all targets exist), all 3 audit buttons open the popup, × and Back to the site close it, Copy address, validation (empty name, bad email, unticked consent), privacy/referral/favicon/og/scrollcraft all 200. No horizontal scroll on mobile.
 - **Done:** Test opt-in ("CTA Test") accepted by Web3Forms: thank-you showed, which the code only shows on HTTP OK + `success: true`.
