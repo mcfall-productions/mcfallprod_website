@@ -1,5 +1,11 @@
 # Project log
 
+## 2026-11-29 · Daily CTA check: all clear
+- **Done:** Live site checked at desktop and 375px: nav anchors (incl. #overview) land under the bar, all 3 audit buttons open the popup, × and Back to the site close it, Copy address, validation (empty name, bad email, unticked consent), privacy/referral/portfolio/favicon/og/scrollcraft all 200. No console errors, no horizontal scroll.
+- **Done:** Test opt-in ("CTA Test") POST to Web3Forms returned 200 with `success: true` and YES consent; thank-you showed. Email arrived at team@scottmcfall.com at 2:25 PM (yesterday's also confirmed there).
+- **Waiting on:** Nothing new.
+- **Next:** Same check tomorrow.
+
 ## 2026-11-28 · Daily CTA check: all clear (delivery not verified)
 - **Done:** Live site checked at desktop and 375px: nav anchors land on their sections, all 3 audit buttons open the popup, × and Back to the site close it, Copy address, validation (empty, bad email, unticked consent), privacy/referral/favicon/og/scrollcraft all 200. No console errors, no horizontal scroll.
 - **Done:** Test opt-in ("CTA Test") POST to Web3Forms returned 200 with `success: true` and YES consent; thank-you showed.
