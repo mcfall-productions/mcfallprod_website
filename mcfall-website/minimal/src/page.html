@@ -1004,7 +1004,7 @@ build();
         <label for="show-email" class="sr">Your email address</label>
         <input id="show-email" class="in" name="email" type="email" autocomplete="email" maxlength="160" placeholder="Your email address" required>
         <input type="text" id="show-site" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-        <label class="pop__check" for="show-news"><input type="checkbox" id="show-news" name="newsletter" value="yes"><span id="news-text">Also send me the McFall Productions weekly email newsletter (optional). I can unsubscribe at any time using the link in every email, or by writing to team@mcfallprod.com.</span></label>
+        <label class="pop__check" for="show-news"><input type="checkbox" id="show-news" name="newsletter" value="yes"><span id="news-text">Also send me the McFall Productions email newsletter (optional). I can unsubscribe at any time using the link in every email, or by writing to team@mcfallprod.com.</span></label>
         <p class="pop__legal" id="consent-note">We'll use your email to send your audit and reply to you. McFall Productions, team@mcfallprod.com. <a href="/privacy/" data-privacy target="_blank" rel="noopener">Privacy policy</a></p>
         <button class="btn btn--full" id="btn-send" type="submit">Email me my free audit</button>
         <p class="note" id="form-status" role="status" hidden></p>
@@ -1243,7 +1243,7 @@ build();
   var isUS = US_ZONES.indexOf(visitorTz) !== -1, newsBox = $('#show-news'), newsText = $('#news-text');
   if (isUS) {
     newsBox.required = true;
-    newsText.textContent = 'I agree to receive my free audit and the McFall Productions weekly email newsletter. I can unsubscribe at any time using the link in every email, or by writing to team@mcfallprod.com.';
+    newsText.textContent = 'I agree to receive my free audit and the McFall Productions email newsletter. I can unsubscribe at any time using the link in every email, or by writing to team@mcfallprod.com.';
   }
   function consentRecord() {
     if (!newsBox.checked) return 'NO, audit only. Do not add to the newsletter. Browser time zone: ' + (visitorTz || 'unknown');
@@ -1274,7 +1274,7 @@ build();
     var name = clean(nameIn.value, 120), email = clean(emailIn.value, 160);
     if (!name) { say('Type your show\'s name first.'); nameIn.focus(); return; }
     if (!email || !emailIn.checkValidity()) { say('Enter a valid email address so we know where to send it.'); emailIn.focus(); return; }
-    if (isUS && !newsBox.checked) { say('Please tick the box to agree to receive your audit and our weekly newsletter.'); newsBox.focus(); return; }
+    if (isUS && !newsBox.checked) { say('Please tick the box to agree to receive your audit and our newsletter.'); newsBox.focus(); return; }
     say('');
     if ($('#show-site').value) { finish(); return; }   /* spam trap: bots fill the hidden field */
     btn.disabled = true; btn.textContent = 'Sending\u2026';
