@@ -1,5 +1,10 @@
 # Project log
 
+## 2026-11-30 · Daily CTA check: all clear
+- **Done:** Live site checked at desktop and 375px: 3 "Get my free audit" buttons open the popup, × and "Back to the site" close it, nav anchors land on their sections, Copy address works (selects text when clipboard is blocked), 11 outbound links return 200, no console errors or 404s. Empty and invalid-email messages show.
+- **Done:** "CTA Test" submit: Web3Forms 200 `success: true`, thank-you shown, email arrived in team@scottmcfall.com at 2:12 PM. The MailerLite newsletter call was stubbed in the test so Lauren isn't added to the list daily.
+- **Next:** Nothing.
+
 ## 2026-11-23 · Audit popup consent by region, privacy page (PR #46)
 - **Done:** Merged and live 2026-11-23 ([PR #46](https://github.com/mcfall-productions/mcfallprod_website/pull/46), `568fdfa`), checked on mcfallprod.com. US time zones keep the required audit + newsletter box; everyone else gets the audit with a separate optional unticked box. Box moved above the send button. Consent record now saves the exact wording and time zone. Added `/privacy/`, plus the Asheville mailing address and privacy link in the popup and footer. Tested US, Toronto, Paris and UTC with form sends blocked.
 - **Done:** Google Analytics now loads only for US time zones (`live.mjs`), and the privacy page says so. Checked 3 US zones (loads) and Toronto, Paris, London, UTC (doesn't).
