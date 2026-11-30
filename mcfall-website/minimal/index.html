@@ -1682,6 +1682,17 @@ build();
     return 'YES, ticked ' + (isUS ? 'required' : 'optional') + ' box: "' + newsText.textContent + '" at ' + new Date().toISOString() + '. Browser time zone: ' + (visitorTz || 'unknown');
   }
 
+  /* Newsletter list: only people who ticked the box go to MailerLite (form "Website audit popup - Newsletter",
+     group "Newsletter"). It runs alongside the audit request and never blocks or fails it. */
+  var NEWS_ENDPOINT = 'https://assets.mailerlite.com/jsonp/2835689/forms/205584254519740006/subscribe';
+  function joinNewsletter(email) {
+    try {
+      var body = new URLSearchParams();
+      body.append('fields[email]', email); body.append('ml-submit', '1'); body.append('anticsrf', 'true');
+      fetch(NEWS_ENDPOINT, { method: 'POST', body: body }).catch(function () {});
+    } catch (err) {}
+  }
+
   function say(msg) { status.textContent = msg || ''; status.hidden = !msg; }
   function clean(s, n) { return String(s == null ? '' : s).replace(/\s+/g, ' ').trim().slice(0, n || 200); }
   function finish() {
@@ -1707,6 +1718,7 @@ build();
       say('That didn\'t go through. Try again, or email your show\'s name to team@mcfallprod.com.');
     }
     var wait = setTimeout(fail, WAIT_MS);
+    if (newsBox.checked) joinNewsletter(email);
     fetch(AUDIT_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({ access_key: AUDIT_KEY, subject: 'Free audit request: ' + name, from_name: 'McFall Productions website', name: name, email: email, show: name, newsletter_consent: consentRecord(), botcheck: '' }) })
       .then(function (r) { return r.json().catch(function () { return null; }).then(function (j) { return { ok: r.ok, j: j }; }); })
