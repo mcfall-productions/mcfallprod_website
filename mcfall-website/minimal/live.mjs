@@ -5,6 +5,9 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const here = new URL('.', import.meta.url).pathname;
 const out = process.argv[2] || 'dist/index.html';
 const body = readFileSync(here + 'index.html', 'utf8').replace(/<title>[^<]*<\/title>\s*/, '');
+// Analytics loads only for US time zones (no cookie consent banner). Same list as the audit popup.
+const usZones = body.match(/var US_ZONES = '([^']+)'/)?.[1];
+if (!usZones) throw new Error('US_ZONES not found in the page');
 const head = `<!doctype html>
 <html lang="en">
 <head>
