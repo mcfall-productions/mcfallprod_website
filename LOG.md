@@ -1,5 +1,10 @@
 # Project log
 
+## 2026-12-02 · Daily CTA check: all clear
+- **Done:** Live site checked at desktop and 375px: nav anchors, 3 audit buttons, popup open/close/× and "Back to the site", Copy address, outbound links, no console errors. Empty and bad-email validation work. Test opt-in POST returned 200 `success: true` (MailerLite 200 too); thank-you shows; "Free audit request: CTA Test" arrived in team@scottmcfall.com at 2:11 PM.
+- **Waiting on:** Nothing.
+- **Note:** Local checkout in `~/Coding/mcfallprod_website` is still the old pre-rename history; `git pull` conflicts. Logged from a temp worktree.
+
 ## 2026-12-01 · Daily CTA check: all clear
 - **Done:** Live site checked at desktop and 375px: nav anchors land on their sections, all 3 audit buttons open/close the popup, Copy address copies team@mcfallprod.com, outbound links return 200, no console errors. Validation messages work (empty name, bad email, unticked box). Test opt-in POST returned 200 `success: true` (MailerLite 200 too); thank-you, "Back to the site" and × work; "Free audit request: CTA Test" arrived in team@scottmcfall.com.
 - **Waiting on:** Nothing.
