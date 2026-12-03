@@ -576,7 +576,15 @@ ul, ol { padding: 0; list-style: none; }
 .tease p { color: var(--sc-ink-soft); font-size: 1.0625rem; }
 .tease p b { color: var(--sc-accent); font-weight: 600; }
 .center .tease { justify-items: center; }
-.production__ask { font-size: 1.0625rem; font-weight: 600; letter-spacing: 0.02em; color: var(--sc-accent); }
+.duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(0.75rem, 2vw, 1.25rem); width: min(100%, 46rem); margin-top: 0.4rem; text-align: left; }
+.duo > a { display: grid; gap: 0.45rem; align-content: start; padding: clamp(1.2rem, 3vw, 1.6rem); border-radius: 1.5rem; background: var(--sc-surface); color: inherit; text-decoration: none; box-shadow: inset 0 0 0 1px var(--hair); transition: box-shadow .2s; }
+.duo > a:hover { box-shadow: inset 0 0 0 1px var(--sc-accent); }
+.duo small { font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; color: var(--sc-accent); }
+.duo b { font-size: 1.25rem; letter-spacing: -0.016em; }
+.duo span { color: var(--sc-ink-soft); line-height: 1.4; }
+.duo i { font-style: normal; font-weight: 600; color: var(--sc-accent); margin-top: 0.2rem; }
+@media (max-width: 640px) { .duo { grid-template-columns: minmax(0, 1fr); } }
+.kicker, .production__ask { font-size: 1.0625rem; font-weight: 600; letter-spacing: 0.02em; color: var(--sc-accent); }
 
 .perks { display: grid; gap: 1rem; margin-block: clamp(2.5rem, 6vw, 4.5rem); }
 .perks .h-md { max-width: 22ch; }
@@ -788,8 +796,9 @@ ul, ol { padding: 0; list-style: none; }
   <div class="wrap bar__in">
     <a class="bar__mark" href="#top">McFall Productions</a>
     <nav aria-label="Sections">
-      <a href="#back-catalog">Back catalog</a>
       <a href="#production">Production</a>
+      <a href="#back-catalog">Back catalog</a>
+      <a href="#shows">Shows</a>
       <a href="#team">Team</a>
     </nav>
     <button class="btn btn--sm" type="button" data-open>Get my free audit</button>
@@ -802,12 +811,15 @@ ul, ol { padding: 0; list-style: none; }
 <section class="hero" data-sc-act="flow" data-tone="light">
   <div class="wrap hero__copy">
     <h1 class="h-xl">We build every <span class="gold-word">podcast episode</span> to earn.</h1>
-    <p class="lede">So listeners find it when they search Google, YouTube, Apple and Spotify. The one you publish next week, and the hundreds you've already made.</p>
+    <p class="lede">We produce the episode you publish next week, and we bring back the hundreds you've already made, so listeners find them on Google, YouTube, Apple and Spotify.</p>
+    <div class="duo">
+      <a href="#production"><small>Podcast production</small><b>Your next episode</b><span>Editing, publishing, show notes, clips and growth strategy for your weekly show.</span><i>See production &rsaquo;</i></a>
+      <a href="#back-catalog"><small>Back Catalog Goldmine</small><b>Every episode behind it</b><span>New titles, show notes and transcripts for your whole archive, published for you.</span><i>See the back catalog work &rsaquo;</i></a>
+    </div>
     <div class="row">
-      <button class="btn" type="button" data-open>Get my free audit</button>
+      <a class="btn" href="https://calendly.com/l-mcfall" target="_blank" rel="noopener noreferrer">Talk to Lauren &amp; Scott</a>
       <div class="row">
-        <a class="more" href="https://calendly.com/l-mcfall" target="_blank" rel="noopener noreferrer">Talk to Lauren &amp; Scott</a>
-        <a class="more" href="#overview">Watch the 2-minute overview</a>
+        <button class="more" type="button" data-open style="background:none;border:0;cursor:pointer;font:inherit">Get my free back catalog audit</button>
       </div>
     </div>
   </div>
@@ -823,10 +835,63 @@ ul, ol { padding: 0; list-style: none; }
   </p>
 </section>
 
+<!-- 7. PRODUCTION: real figures -->
+<section id="production" class="tile production" data-tone="light">
+  <div class="wrap center stack">
+    <p class="kicker" data-sc-in>Podcast production</p>
+    <h2 class="h-lg" data-sc-in>A complete podcast partner</h2>
+    <p class="lede" data-sc-in>From guest prep and editing to publishing and monetization strategy, we handle every new episode, and we title it to be found from day one.</p>
+    <dl class="ledger">
+      <div><dt>Podcast downloads produced since 2020</dt><dd><span data-sc-count="0 30.8">30.8</span>M+</dd></div>
+      <div><dt>Increase in weekly downloads on a show we produce after we put our title and show-notes practices on new episodes</dt><dd>20%+</dd></div>
+      <div><dt>Increased watch time on YouTube in one month</dt><dd><span data-sc-count="0 27">27</span>%</dd></div>
+    </dl>
+    <div class="acc">
+      <details>
+        <summary>Launch &amp; pre-production</summary>
+        <div class="acc__body"><p>We take care of guest outreach, scheduling, and interview prep, so you show up ready to shine.</p></div>
+      </details>
+      <details>
+        <summary>Editing &amp; post-production</summary>
+        <div class="acc__body"><p>Crystal-clear audio and polished video. Distractions removed, branded intros and outros added, captions and graphics included.</p></div>
+      </details>
+      <details>
+        <summary>Publishing &amp; promotion</summary>
+        <div class="acc__body"><p>We upload and distribute across platforms (Apple, Spotify and the rest), plus create SEO show notes and custom social assets: two reels and one graphic per episode.</p></div>
+      </details>
+      <details>
+        <summary>Growth &amp; monetization</summary>
+        <div class="acc__body"><p>From sponsorships and host-read ads to premium content and programmatic monetization, we help your podcast generate revenue while growing its reach.</p></div>
+      </details>
+    </div>
+    <p class="pricing"><strong>Pricing designed around you.</strong> Every podcast is different, so we don't force flat rates. We design custom packages that match your production needs, release schedule, and growth goals. Our mission is to deliver early, not just on time.</p>
+  </div>
+</section>
+
+<!-- 8. THE SHOWS -->
+<section id="shows" class="tile gr" data-tone="light">
+  <div class="wrap center stack">
+    <h2 class="h-lg">Trusted by top podcasts</h2>
+    <p class="lede">We've helped leading voices build, grow, and scale their shows.</p>
+    <div class="shows">
+      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-school-of-greatness/id596047499" target="_blank" rel="noopener noreferrer"><img src="images/school-of-greatness.jpg" width="500" height="500" alt=""><b>The School of Greatness</b><span>with Lewis Howes</span></a>
+      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-daily-motivation/id1634106069" target="_blank" rel="noopener noreferrer"><img src="images/tdm.jpg" width="640" height="640" alt=""><b>The Daily Motivation</b><span>with Lewis Howes</span></a>
+      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/well-beyond-40/id911502027" target="_blank" rel="noopener noreferrer"><img src="images/well-beyond-40-podcast.jpg" width="500" height="500" alt=""><b>Well Beyond 40</b><span>with JJ Virgin</span></a>
+      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-big-shift-the-business-of-making-a-difference/id977754152" target="_blank" rel="noopener noreferrer"><img src="images/the-big-shift.jpg" width="500" height="500" alt=""><b>The Big Shift</b><span>with Bill Baren</span></a>
+      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/bound-by-art-a-tattoo-artists-survival-guide/id1777930586" target="_blank" rel="noopener noreferrer"><img src="images/bound-by-art.jpg" width="500" height="500" alt=""><b>Bound By Art</b><span>with Missi Blue</span></a>
+      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-bad-mom-podcast-parenting-the-anxious-generation/id1840678865" target="_blank" rel="noopener noreferrer"><img src="images/bad-mom-podcast.jpg" width="500" height="500" alt=""><b>The Bad Mom Podcast</b><span>with Vivian Glyck</span></a>
+      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-dr-robert-whitfield-show/id1678143554" target="_blank" rel="noopener noreferrer"><img src="images/robwhitfield.jpg" width="256" height="256" alt=""><b>The Dr. Robert Whitfield Show</b><span>with Dr. Robert Whitfield</span></a>
+      <a data-sc-tilt="5" href="https://www.youtube.com/channel/UCsTH_hVrWE84q__HKqDIQZg" target="_blank" rel="noopener noreferrer"><img src="images/hanu-logo.jpg" width="500" height="500" alt=""><b>Hanu Health</b><span>with Dr. Jay Wiles</span></a>
+      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/a-waste-of-time-radio/id1362171849" target="_blank" rel="noopener noreferrer"><img src="images/awot-logo.jpg" width="500" height="500" alt=""><b>AWOT Radio</b><span>103.3 FM</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- 2. BURIED -->
 <section id="back-catalog" class="tile gr buried" data-tone="light">
   <div class="wrap">
     <div class="stack center" data-sc-in data-sc-stagger="70">
+      <p class="kicker">Back Catalog Goldmine</p>
       <h2 class="h-lg">Your old episodes aren't bad. They're hard to find.</h2>
       <p class="lede">Old episodes don't stop being valuable. They just stop being found. Search engines and podcast apps can only match what's written down: the title, the show notes and the transcript. We rewrite all three for every episode in your back catalog, to today's best practices and in the words people search for. Then we publish it ourselves, so the same strong title and notes show up on your podcast host, in Apple and Spotify, on your website, and on your YouTube channel. Then we show you which episodes are being found again.</p>
     </div>
@@ -1306,64 +1371,12 @@ build();
   </div>
 </section>
 
-<!-- 7. PRODUCTION: real figures -->
-<section id="production" class="tile production" data-tone="light">
-  <div class="wrap center stack">
-    <p class="production__ask" data-sc-in>Need a podcast producer for your future episodes? We do that too.</p>
-    <h2 class="h-lg" data-sc-in>A complete podcast partner</h2>
-    <p class="lede" data-sc-in>From editing and publishing to growth and monetization strategy, we handle it all so your podcast sounds as world-class as your ideas.</p>
-    <dl class="ledger">
-      <div><dt>Podcast downloads produced since 2020</dt><dd><span data-sc-count="0 30.8">30.8</span>M+</dd></div>
-      <div><dt>Increase in weekly downloads on a show we produce after we put our title and show-notes practices on new episodes</dt><dd>20%+</dd></div>
-      <div><dt>Increased watch time on YouTube in one month</dt><dd><span data-sc-count="0 27">27</span>%</dd></div>
-    </dl>
-    <div class="acc">
-      <details>
-        <summary>Launch &amp; pre-production</summary>
-        <div class="acc__body"><p>We take care of guest outreach, scheduling, and interview prep, so you show up ready to shine.</p></div>
-      </details>
-      <details>
-        <summary>Editing &amp; post-production</summary>
-        <div class="acc__body"><p>Crystal-clear audio and polished video. Distractions removed, branded intros and outros added, captions and graphics included.</p></div>
-      </details>
-      <details>
-        <summary>Publishing &amp; promotion</summary>
-        <div class="acc__body"><p>We upload and distribute across platforms (Apple, Spotify and the rest), plus create SEO show notes and custom social assets: two reels and one graphic per episode.</p></div>
-      </details>
-      <details>
-        <summary>Growth &amp; monetization</summary>
-        <div class="acc__body"><p>From sponsorships and host-read ads to premium content and programmatic monetization, we help your podcast generate revenue while growing its reach.</p></div>
-      </details>
-    </div>
-    <p class="pricing"><strong>Pricing designed around you.</strong> Every podcast is different, so we don't force flat rates. We design custom packages that match your production needs, release schedule, and growth goals. Our mission is to deliver early, not just on time.</p>
-  </div>
-</section>
-
-<!-- 8. THE SHOWS -->
-<section class="tile gr" data-tone="light">
-  <div class="wrap center stack">
-    <h2 class="h-lg">Trusted by top podcasts</h2>
-    <p class="lede">We've helped leading voices build, grow, and scale their shows.</p>
-    <div class="shows">
-      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-school-of-greatness/id596047499" target="_blank" rel="noopener noreferrer"><img src="images/school-of-greatness.jpg" width="500" height="500" alt=""><b>The School of Greatness</b><span>with Lewis Howes</span></a>
-      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-daily-motivation/id1634106069" target="_blank" rel="noopener noreferrer"><img src="images/tdm.jpg" width="640" height="640" alt=""><b>The Daily Motivation</b><span>with Lewis Howes</span></a>
-      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/well-beyond-40/id911502027" target="_blank" rel="noopener noreferrer"><img src="images/well-beyond-40-podcast.jpg" width="500" height="500" alt=""><b>Well Beyond 40</b><span>with JJ Virgin</span></a>
-      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-big-shift-the-business-of-making-a-difference/id977754152" target="_blank" rel="noopener noreferrer"><img src="images/the-big-shift.jpg" width="500" height="500" alt=""><b>The Big Shift</b><span>with Bill Baren</span></a>
-      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/bound-by-art-a-tattoo-artists-survival-guide/id1777930586" target="_blank" rel="noopener noreferrer"><img src="images/bound-by-art.jpg" width="500" height="500" alt=""><b>Bound By Art</b><span>with Missi Blue</span></a>
-      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-bad-mom-podcast-parenting-the-anxious-generation/id1840678865" target="_blank" rel="noopener noreferrer"><img src="images/bad-mom-podcast.jpg" width="500" height="500" alt=""><b>The Bad Mom Podcast</b><span>with Vivian Glyck</span></a>
-      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/the-dr-robert-whitfield-show/id1678143554" target="_blank" rel="noopener noreferrer"><img src="images/robwhitfield.jpg" width="256" height="256" alt=""><b>The Dr. Robert Whitfield Show</b><span>with Dr. Robert Whitfield</span></a>
-      <a data-sc-tilt="5" href="https://www.youtube.com/channel/UCsTH_hVrWE84q__HKqDIQZg" target="_blank" rel="noopener noreferrer"><img src="images/hanu-logo.jpg" width="500" height="500" alt=""><b>Hanu Health</b><span>with Dr. Jay Wiles</span></a>
-      <a data-sc-tilt="5" href="https://podcasts.apple.com/us/podcast/a-waste-of-time-radio/id1362171849" target="_blank" rel="noopener noreferrer"><img src="images/awot-logo.jpg" width="500" height="500" alt=""><b>AWOT Radio</b><span>103.3 FM</span></a>
-    </div>
-  </div>
-</section>
-
 <!-- 9. THE PEOPLE -->
 <section id="team" class="tile" data-tone="light">
   <div class="wrap">
     <div class="stack center" data-sc-in data-sc-stagger="70">
       <h2 class="h-lg">Lauren &amp; Scott McFall</h2>
-      <p class="lede" style="max-width:46rem">We're a husband-and-wife business, and we produce The School of Greatness and The Daily Motivation. When we took on Lewis's back catalog, we built our own tools to do it properly at that size. That's the work we now do for other shows, and every project gets both of us.</p>
+      <p class="lede" style="max-width:46rem">We're a husband-and-wife business, and we produce The School of Greatness and The Daily Motivation. When we took on Lewis's back catalog, we built our own tools to do it properly at that size. Now we do both for other shows: production for the next episode, and the back catalog behind it. Every project gets both of us.</p>
     </div>
     <div class="people" data-sc-in data-sc-stagger="80">
       <div class="person">
@@ -1398,16 +1411,14 @@ build();
 <section id="assay" class="tile dk assay" data-tone="dark">
   <div class="wrap center">
     <div id="assay-idle" class="stack center">
-      <h2 class="h-lg">Find out what's buried in your back catalog.</h2>
-      <p class="lede">We'll run your public feed through the same checks we used on <strong class="hl"><em>The School of Greatness</em></strong> and send you your podcast's Buried Gold Report, our free two-page audit, within 48 hours, plus a before-and-after on 10 of your own titles. All we need is your show's name. No login or APIs required.</p>
-      <div class="row" style="margin-top:.6rem"><button class="btn" type="button" data-open>Get my free audit</button></div>
+      <h2 class="h-lg">Your next episode, and every one before it.</h2>
+      <p class="lede">Want us to produce your show? Book a call with Lauren &amp; Scott and tell us where it's headed.</p>
+      <p class="lede">Curious about your archive? We'll run your public feed through the same checks we used on <strong class="hl"><em>The School of Greatness</em></strong> and send you your podcast's Buried Gold Report, our free two-page audit, within 48 hours, plus a before-and-after on 10 of your own titles. All we need is your show's name. No login or APIs required.</p>
+      <div class="row" style="margin-top:.6rem"><a class="btn" href="https://calendly.com/l-mcfall" target="_blank" rel="noopener noreferrer">Talk to Lauren &amp; Scott</a><button class="btn btn--ghost" type="button" data-open>Get my free audit</button></div>
     </div>
 
     <div class="ask">
-      <p class="ask__line">That's the catalog. Every project gets both of us.</p>
-      <div class="row">
-        <a class="more" href="https://calendly.com/l-mcfall" target="_blank" rel="noopener noreferrer">Talk to Lauren &amp; Scott</a>
-      </div>
+      <p class="ask__line">Production or back catalog, every project gets both of us.</p>
       <p class="note">The Buried Gold Report is free. Send your show's name to <span class="addr">team@mcfallprod.com</span><button class="link" type="button" id="btn-copy">Copy address</button></p>
     </div>
 
