@@ -1,5 +1,10 @@
 # Project log
 
+## 2026-12-04 · Daily CTA check: all clear
+- **Done:** Live site checked at desktop and 375px: nav anchors and hero cards land on their sections, all 3 audit buttons open the popup, × and "Back to the site" close it, outbound links return 200, no console errors or 404s. Empty-name, bad-email and unticked-box validation work. Test opt-in POST returned 200 `success: true` (MailerLite 200 too); thank-you shows; "Free audit request: CTA Test" arrived in team@scottmcfall.com at 2:12 PM.
+- **Waiting on:** Nothing.
+- **Note:** Copy address showed the "Selected. Press copy" fallback (test pane denies clipboard). Local checkout is still the old history; logged from a temp worktree.
+
 ## 2026-12-03 · Daily CTA check: all clear
 - **Done:** Live site checked at desktop and 375px: nav anchors land on their sections, all 3 audit buttons open the popup, × and "Back to the site" close it, outbound links return 200, no console errors or 404s. Empty-name and bad-email validation work. Test opt-in POST returned 200 `success: true` (MailerLite 200 too); thank-you shows; "Free audit request: CTA Test" arrived in team@scottmcfall.com at 2:11 PM.
 - **Waiting on:** Nothing.
