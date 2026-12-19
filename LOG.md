@@ -1,5 +1,10 @@
 # Project log
 
+## 2026-12-19 · Daily CTA check: all clear
+- **Done:** Live site checked at desktop and 375px: nav anchors, logo and hero cards land on their sections, all 3 audit buttons open the popup, × and "Back to the site" close it, Copy address responds, outbound links and /privacy/ return 200, no console errors or 404s, no sideways scroll. Empty-name, bad-email and unticked-box validation work. Web3Forms POST returned 200 and the thank-you showed (it renders only on `success: true`; MailerLite 200 too); "Free audit request: CTA Test" arrived in team@scottmcfall.com at 3:25 PM.
+- **Waiting on:** Nothing.
+- **Note:** Local checkout is still the old history (ahead 16, behind 154); logged from the mcfallprod_website-cta worktree.
+
 ## 2026-12-18 · Daily CTA check: all clear
 - **Done:** Live site checked at desktop and 375px: nav anchors, logo and hero cards land on their sections, all 3 audit buttons open the popup, × and "Back to the site" close it, Copy address responds, outbound links and /privacy/ return 200, no console errors or 404s, no sideways scroll. Empty-name and bad-email validation work. Web3Forms POST returned 200 and the thank-you showed (it renders only on `success: true`; MailerLite 200 too); "Free audit request: CTA Test" arrived in team@scottmcfall.com at 4:28 PM.
 - **Waiting on:** Nothing.
