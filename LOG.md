@@ -1,5 +1,11 @@
 # Project log
 
+## 2026-12-25 · Daily CTA check: site passes, email delivery unconfirmed (4th day)
+- **Done:** Live site checked at desktop and 375px. Nav anchors land on their sections, all 3 audit buttons open the popup, and ×, Escape and "Back to the site" close it. Copy address responds, all outbound links and /privacy/ return 200, no console errors or 404s, no sideways scroll. Empty-name, bad-email and unticked-box validation work. The Web3Forms POST returned HTTP 200 with `success: true` (MailerLite also 200, `success: true`) and the thank-you showed (7:28 PM ET).
+- **Waiting on:** Lauren to sign team@scottmcfall.com back into Gmail in Chrome. It still redirects to Google's "confirm identity" sign-in page, so today's "Free audit request: CTA Test" email couldn't be checked (tried twice). 4th day running.
+- **Next:** Confirm the CTA Test emails from 12-22 to 12-25 arrived once Gmail is signed in again.
+- **Note:** Local checkout is still on the old history (ahead 16, behind 160), so this was logged from the mcfallprod_website-cta worktree.
+
 ## 2026-12-24 · Daily CTA check: site passes, email delivery unconfirmed (3rd day)
 - **Done:** Live site checked at desktop and 375px. Nav anchors and the logo land on their sections, all 3 audit buttons open the popup, and ×, Escape and "Back to the site" close it. Copy address responds, all outbound links and /privacy/ return 200, no console errors or 404s, no sideways scroll. Empty-name, bad-email and unticked-box validation work. The Web3Forms POST returned HTTP 200 with `success: true` (MailerLite also 200, `success: true`) and the thank-you showed (2:52 PM ET).
 - **Waiting on:** Lauren to sign team@scottmcfall.com back into Gmail in Chrome. It still redirects to Google's "confirm identity" sign-in page, so today's "Free audit request: CTA Test" email couldn't be checked (tried twice). 3rd day running.
