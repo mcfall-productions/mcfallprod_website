@@ -1,5 +1,10 @@
 # Project log
 
+## 2026-12-28 · CTA Test emails confirmed; check moves to weekly
+- **Done:** Lauren confirmed the CTA Test email arrived on 12-27 and each day before it, so the unconfirmed deliveries from 12-22 to 12-27 are closed. The site check now runs Tuesdays at about 2:10 PM instead of daily.
+- **Waiting on:** Gmail in Chrome still needs a fresh sign-in to team@scottmcfall.com before the check can confirm delivery itself.
+- **Next:** First weekly check is Tuesday 12-29.
+
 ## 2026-12-27 · Daily CTA check: site passes, email delivery unconfirmed (6th day)
 - **Done:** Live site checked at desktop and 375px. Nav anchors and the logo land on their sections, all 3 audit buttons open the popup, and ×, Escape and "Back to the site" close it. All outbound links and /privacy/ return 200, no console errors or 404s, no sideways scroll. Empty-name, empty/bad-email and unticked-box validation work. The Web3Forms POST returned HTTP 200 with `success: true` (MailerLite also 200, `success: true`) and the thank-you showed (3:13 PM ET). Copy address showed its fallback ("Selected. Press copy") in the built-in browser, so the actual clipboard copy wasn't tested.
 - **Waiting on:** Lauren to sign team@scottmcfall.com back into Gmail in Chrome. It still lands on Google's "Verify it's you" page, so today's "Free audit request: CTA Test" email couldn't be checked. 6th day running.
