@@ -2,7 +2,8 @@
 
 ## 2026-12-28 · CTA Test emails confirmed; check moves to weekly
 - **Done:** Lauren confirmed the CTA Test email arrived on 12-27 and each day before it, so the unconfirmed deliveries from 12-22 to 12-27 are closed. The site check now runs Tuesdays at about 2:10 PM instead of daily.
-- **Waiting on:** Gmail in Chrome still needs a fresh sign-in to team@scottmcfall.com before the check can confirm delivery itself.
+- **Done:** Gmail in Chrome is signed in to team@scottmcfall.com again. The 12-27 "Free audit request: CTA Test" email is in the inbox, so the check can confirm delivery itself.
+- **Waiting on:** Nothing.
 - **Next:** First weekly check is Tuesday 12-29.
 
 ## 2026-12-27 · Daily CTA check: site passes, email delivery unconfirmed (6th day)
