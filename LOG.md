@@ -1,5 +1,12 @@
 # Project log
 
+## 2026-12-29 · Weekly CTA check: all clear, email delivered
+- **Done:** Live site checked at desktop and 375px. Nav anchors and the logo land on their sections, all 3 audit buttons open the popup, and ×, Escape and "Back to the site" close it. All outbound links and /privacy/ return 200, no console errors or 404s, no sideways scroll on mobile. Empty-name, empty/bad-email and unticked-box validation work.
+- **Done:** The CTA Test opt-in went through: Web3Forms and MailerLite both returned HTTP 200, the thank-you showed, and the "Free audit request: CTA Test" email reached team@scottmcfall.com at 2:38 PM ET. The browser didn't expose the Web3Forms response body, so `success: true` is inferred: the live code shows the thank-you only on that value.
+- **Waiting on:** Nothing.
+- **Next:** Next weekly check is Tuesday 2027-01-05.
+- **Note:** Copy address showed its fallback ("Selected. Press copy") in the built-in browser, so the actual clipboard copy wasn't tested. Logged from the mcfallprod_website-cta worktree because the main checkout is still on the old history.
+
 ## 2026-12-28 · CTA Test emails confirmed; check moves to weekly
 - **Done:** Lauren confirmed the CTA Test email arrived on 12-27 and each day before it, so the unconfirmed deliveries from 12-22 to 12-27 are closed. The site check now runs Tuesdays at about 2:10 PM instead of daily.
 - **Done:** Gmail in Chrome is signed in to team@scottmcfall.com again. The 12-27 "Free audit request: CTA Test" email is in the inbox, so the check can confirm delivery itself.
